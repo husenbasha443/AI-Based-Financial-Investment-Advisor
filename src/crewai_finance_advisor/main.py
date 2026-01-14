@@ -13,7 +13,7 @@ def run():
     # }
     
     inputs = {
-    "query": "Analyze Nippon India Silver ETF as a high-risk long-term investment"
+    "query": "I earn ₹40,000 per month and want to save for the future."
     }
 
 
