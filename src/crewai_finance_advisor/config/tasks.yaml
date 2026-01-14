@@ -1,17 +1,26 @@
-research_task:
+analyze_market:
   description: >
-    Conduct a thorough research about {topic}
-    Make sure you find any interesting and relevant information given
-    the current year is {current_year}.
+    Analyze current financial and stock market trends relevant
+    to the user's investment goal.
   expected_output: >
-    A list with 10 bullet points of the most relevant information about {topic}
-  agent: researcher
+    A detailed market analysis report highlighting trends,
+    opportunities, and risks.
+  agent: market_analyst
 
-reporting_task:
+assess_risk:
   description: >
-    Review the context you got and expand each topic into a full section for a report.
-    Make sure the report is detailed and contains any and all relevant information.
+    Assess the investment risks based on market analysis
+    and user risk profile.
   expected_output: >
-    A fully fledged report with the main topics, each with a full section of information.
-    Formatted as markdown without '```'
-  agent: reporting_analyst
+    A clear risk assessment categorizing investments as
+    low, medium, or high risk.
+  agent: risk_assessor
+
+recommend_investment:
+  description: >
+    Recommend suitable investment options based on market
+    trends and risk assessment.
+  expected_output: >
+    A final investment recommendation aligned with the
+    user's financial goals and risk profile.
+  agent: investment_advisor
