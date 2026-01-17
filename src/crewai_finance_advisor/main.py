@@ -13,7 +13,7 @@ def run():
     # }
     
     inputs = {
-    "query": "I earn ₹40,000 per month and want to save for the future."
+    "query": "I want to invest in mutual funds for long term wealth creation."
     }
 
 
